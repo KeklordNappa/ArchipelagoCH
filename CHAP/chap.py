@@ -88,12 +88,12 @@ class CloneHeroYamlGenerator(tk.Tk):
 
         # goal songs req
         self.goal_songs_required = tk.IntVar(value=70)
-        self._add_slider(opt_frame, "Percent Songs Required to Unlock Finale:", 1, self.goal_songs_required, 5, 100,
+        self._add_slider(opt_frame, "Percent Songs Required to Unlock Encore:", 1, self.goal_songs_required, 5, 100,
                          pad)
 
         # goal stars req
         self.goal_stars_required = tk.IntVar(value=60)
-        self._add_slider(opt_frame, "Percent Stars Required to Unlock Finale:", 2, self.goal_stars_required, 5, 100,
+        self._add_slider(opt_frame, "Percent Stars Required to Unlock Encore:", 2, self.goal_stars_required, 5, 100,
                          pad)
 
         # clear stars

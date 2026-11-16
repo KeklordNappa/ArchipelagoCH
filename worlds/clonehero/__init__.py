@@ -5,7 +5,17 @@ from worlds.AutoWorld import World, WebWorld
 from .Items import CloneHeroItem, item_table
 from .Locations import CloneHeroLocation, location_table
 from .Options import CloneHeroOptions, GoalType
+from worlds.LauncherComponents import Component, components, Type, launch_subprocess
 
+def launch_client():
+    from .CHAPClient import launch
+    launch_subprocess(launch, name="CHAPClient")
+
+components.append(Component(
+    "Clone Hero Client",
+    func=launch_client,
+    component_type=Type.CLIENT
+))
 
 class CloneHeroWeb(WebWorld):
     theme = "partyTime"
